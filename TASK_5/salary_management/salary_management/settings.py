@@ -88,7 +88,7 @@ ASGI_APPLICATION = "salary_management.asgi.application"
 # }
 
 # MongoDB connection (for chat persistence)
-MONGO_URI = "mongodb+srv://snehyadav:18sneh03@cluster0.xv9wtqe.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+MONGO_URI = ""
 MONGO_DB_NAME = "Ywork"
 MONGO_COLLECTION = "Cluster0"
 
